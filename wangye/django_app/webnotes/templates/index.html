@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS50 Web笔记首页</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .section-link {
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-left: 4px solid #007bff;
+            text-decoration: none;
+            color: #333;
+        }
+        .section-link:hover {
+            background-color: #e9ecef;
+        }
+    </style>
+</head>
+<body>
+    <h1>CS50 Web笔记首页</h1>
+    <p>欢迎来到CS50 Web开发课程的笔记系统！</p>
+    
+    <h2>章节列表</h2>
+    <a href="/sections/1" class="section-link">第一章：Text 1</a>
+    <a href="/sections/2" class="section-link">第二章：Text 2</a>
+    <a href="/sections/3" class="section-link">第三章：Text 3</a>
+    
+    <h2>文章列表</h2>
+    <a href="/posts" class="section-link">查看所有文章</a>
+    
+    <script>
+        // 简单的JavaScript来演示动态功能
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('页面加载完成！');
+        });
+    </script>
+</body>
+</html>
